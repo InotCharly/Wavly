@@ -1,0 +1,8 @@
+{
+  "name": "Wavly",
+  "description": "Reproductor musical con mezclas DJ rítmicas, locutores FM con sonidos propios, modo Party en vivo, biblioteca sin conexión y diseño Liquid Glass personalizable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
